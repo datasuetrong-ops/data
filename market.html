@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BidSpace - Market</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <!-- พื้นหลัง particles -->
+  <div id="particles-js"></div>
+
+  <!-- โลโก้ -->
+  <div class="logo">
+    <span class="icon">🌌 </span>
+    <span class="text">BidSpace</span>
+  </div>
+
+  <h2 class="market-title">ตลาดประมูล</h2>
+  <div id="market" class="market"></div>
+  <button class="back-btn" onclick="goHome()">กลับหน้าแรก</button>
+  <button class="back-btn" onclick="goParticipants()">ดูผู้เข้าร่วม</button>
+
+  <script src="market.js"></script>
+  <script>
+    particlesJS.load("particles-js", "particles.json", function() {
+      console.log("Particles.js loaded on Market!");
+    });
+  </script>
+</body>
+</html>

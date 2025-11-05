@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BidSpace - Auction Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <!-- พื้นหลัง particles -->
+  <div id="particles-js"></div>
+
+  <!-- โลโก้ -->
+  <div class="logo">
+    <span class="icon">🌌 </span>
+    <span class="text">BidSpace</span>
+  </div>
+
+  <!-- ฟอร์มตั้งการประมูล -->
+  <div class="auction-form">
+    <h2>ตั้งสินค้าประมูล</h2>
+    <input type="text" id="itemName" placeholder="ชื่อสินค้า">
+    <input type="number" id="startPrice" placeholder="ราคาเริ่มต้น (บาท)">
+    <input type="number" id="bidStep" placeholder="กำหนดราคาที่จะเพิ่ม (บาท)">
+    <input type="file" id="itemImage" accept="image/*">
+    <button onclick="createAuction()">สร้างการประมูล</button>
+    <button onclick="goMarket()">ไปที่ Market</button>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    particlesJS.load("particles-js", "particles.json", function() {
+      console.log("Particles.js loaded!");
+    });
+  </script>
+</body>
+</html>
